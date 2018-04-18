@@ -25,6 +25,7 @@ extern crate alloc;
 extern crate polkadot_parachain as parachain;
 extern crate wee_alloc;
 extern crate tiny_keccak;
+extern crate pwasm_libc;
 
 use parachain::codec::{Slicable, Input};
 
@@ -32,7 +33,7 @@ use parachain::codec::{Slicable, Input};
 mod wasm;
 
 #[cfg(not(feature = "std"))]
-pub use wasm::validate;
+pub use wasm::*;
 
 #[cfg(not(feature = "std"))]
 use alloc::vec::Vec;
